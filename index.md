@@ -4,13 +4,15 @@ title: YardCats Privacy Policy
 
 # YardCats Privacy Policy
 
-Effective December 22, 2026
+Effective December 23, 2026
 
-Tassarna publishes YardCats, a puzzle game for Android. This policy explains what stays on your device and what may be processed when advertising or purchases are enabled.
+Tassarna publishes YardCats, a puzzle game for Android. This policy explains what stays on your device and how cloud saves, advertising and purchases use data in versions that include those features.
 
 ## Game data
 
-YardCats does not require an account or sync your game progress. Your scores, unlocked yards, unfinished puzzles, and game settings are stored on your device. You can erase this data by clearing YardCats storage in Android settings. Android app backup is disabled for YardCats.
+You can play without an account. YardCats saves scores, unlocked yards, unfinished puzzles and game settings on your device. In versions with cloud saves, signing in to Google Play Games lets YardCats send a copy of this data to Google's Saved Games service and restore it on another device using the same Play Games profile. The game stores your Play Games player ID locally to avoid mixing different players' saves. Older versions save only on the device.
+
+Clearing YardCats storage in Android settings removes the local copy, not a previously synced save. Google provides [instructions for deleting Play Games data](https://support.google.com/googleplay/answer/9130646). Android app backup is disabled for YardCats.
 
 ## Advertising and privacy choices
 
